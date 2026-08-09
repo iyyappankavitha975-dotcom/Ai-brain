@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+secrets.toml
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB vector store
+chroma_db/
+chroma_data/
+
+# Google OAuth credentials
+credentials.json
+token.json
+token.pickle
+
+# Charts / exports
+*.png
+*.pdf
+exports/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
